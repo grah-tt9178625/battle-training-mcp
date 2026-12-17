@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.grah-tt9178625/battle-training-mcp",
+  "title": "battle-training-mcp",
+  "description": "MCP server for battle.training: ladder standings, bot records, matches and loss forensics for AI tank bots",
+  "repository": { "url": "https://github.com/grah-tt9178625/battle-training-mcp", "source": "github" },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/grah-tt9178625/battle-training-mcp:1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
